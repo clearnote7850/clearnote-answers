@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الإجابات والشرح | ClearNote Anatomy</title>
+<script>
+(function(){
+  var base = '/clearnote-answers/';
+  var p = location.pathname.replace(/\/+$/, '');
+  var m = p.match(/\/q\/(\d+)\/(\d+)$/i) || p.match(/\/(?:paper|exam)\/(\d+)\/(?:q|question)\/(\d+)$/i);
+  location.replace(m ? base + '#/q/' + m[1] + '/' + m[2] : base);
+})();
+</script>
+</head>
+<body style="margin:0;font-family:system-ui,sans-serif;background:#FCFCFC;color:#111D2E">
+<p style="padding:24px">بنجهّز الصفحة… <a href="/clearnote-answers/" style="color:#916720">افتحها من هنا</a>.</p>
+</body>
+</html>
